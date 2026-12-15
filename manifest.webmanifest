@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "J.A.R.V.I.S. Personal Assistant",
-  "short_name": "JARVIS",
-  "description": "A JARVIS-inspired voice assistant web app.",
+  "name": "JASON Personal Assistant",
+  "short_name": "JASON",
+  "description": "A personal JASON voice assistant web app.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
